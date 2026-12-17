@@ -8,7 +8,7 @@ Product leader and two-time exited founder. Yale CS, former CERN researcher. New
 
 - [defi-agent-evals](https://github.com/glupta/defi-agent-evals): a Claude agent for onchain financial math, graded by code instead of opinion.
   Three fixes found by reading failures took it from 56% to 100% on 50 tasks. [Memo](https://github.com/glupta/defi-agent-evals/blob/main/docs/memo.md).
-- **Glupta AGI** (private): my multi-agent system on durable workflows. A human approves every send or deploy, and no agent touches money or signing keys.
+- **Glupta** (private): my multi-agent system on Postgres and durable DBOS workflows. A human approves every send or deploy, and no agent touches money or signing keys.
   Most of the commits on this profile come from it.
 
 ### Apps (live; code private)
